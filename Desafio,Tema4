@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+void moverBispo(int passos_restantes) {
+    if (passos_restantes > 0) {
+        printf("Bispo moveu 1 casa na diagonal.\n");
+        moverBispo(passos_restantes - 1);
+    }
+}
+
+int main() {
+    printf("Movimentos do Bispo:\n");
+    int passos_bispo = 5;
+    moverBispo(passos_bispo);
+    return 0;
+}
